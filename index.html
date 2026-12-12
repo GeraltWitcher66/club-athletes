@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سامانه مدیریت ورزشکاران باشگاه</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="logo">🥋</div>
+      <div>
+        <div class="brand-title" id="brandClub">باشگاه رزمی</div>
+        <div class="brand-sub" id="brandSub">نمایندگی ایران</div>
+      </div>
+    </div>
+    <nav id="nav">
+      <a href="#/dashboard" data-page="dashboard"><span>📊</span>داشبورد</a>
+      <a href="#/athletes" data-page="athletes"><span>👤</span>پرونده هنرجویان</a>
+      <a href="#/attendance" data-page="attendance"><span>🗓️</span>حضور و غیاب</a>
+      <a href="#/coaches" data-page="coaches"><span>🧑‍🏫</span>مربیان</a>
+      <a href="#/payments" data-page="payments"><span>💳</span>ثبت‌نام و پرداخت‌ها</a>
+      <a href="#/belts" data-page="belts"><span>🎖️</span>آزمون و احکام کمربند و دان</a>
+      <a href="#/competitions" data-page="competitions"><span>🏆</span>مسابقات</a>
+      <a href="#/reps" data-page="reps"><span>🏢</span>نمایندگان</a>
+      <a href="#/search" data-page="search"><span>🔎</span>جستجو</a>
+      <a href="#/settings" data-page="settings"><span>⚙️</span>تنظیمات</a>
+    </nav>
+    <div class="sidebar-foot">نسخه نمایشی · داده‌ها تستی و محلی هستند</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="منو">☰</button>
+      <h1 id="pageTitle">داشبورد</h1>
+      <div class="topbar-left">
+        <span class="today" id="today"></span>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="modalTitle"></h3><button class="icon-btn" id="modalClose">✕</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="assets/jalali.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
